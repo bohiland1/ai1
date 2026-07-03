@@ -1,0 +1,6 @@
+{
+  "name": "Subtitle Translator & Sync",
+  "description": "مترجم هوشمند و هماهنگ‌ساز دقیق زیرنویس به زبان فارسی با استفاده از هوش مصنوعی Gemini و خروجی SRT",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
